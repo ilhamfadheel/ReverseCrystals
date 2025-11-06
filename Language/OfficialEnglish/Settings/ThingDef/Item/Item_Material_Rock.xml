@@ -1,0 +1,9 @@
+<Texts Type="Thing">
+	<List>
+		<Text Name="Item_LingStone" sParam="Item">
+			<ThingName>Spirit Stone</ThingName>
+			<Desc>Solid formed by condensation of highly concentrated Qi. Consuming it restores 500 Qi, and improves your Qi Affinity for a certain period of time.</Desc>
+			<Item.BeMaterial.NamePrefix>Spirit Stone</Item.BeMaterial.NamePrefix>
+		</Text>
+	</List>
+</Texts>

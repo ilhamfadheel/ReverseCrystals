@@ -1,0 +1,9 @@
+<DanFormulas><List>
+	<Dan Name="LingStone">
+		<Normal>1</Normal>
+		<ItemName>Item_LingStone</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>100</Count>
+	</Dan>
+</List></DanFormulas>
